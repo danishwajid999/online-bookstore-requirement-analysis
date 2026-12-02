@@ -13,7 +13,7 @@ This repository contains the requirement analysis for an Online Book Store syste
 
 ## Files
 
-- `Requirement Analysis assignment.pdf` - the complete requirement analysis document
+- [Requirement Analysis assignment.pdf](Requirement%20Analysis%20assignment.pdf) - the complete requirement analysis document (PDF)
 
 ## Author
 
